@@ -1,0 +1,1 @@
+{"description":"Reads a text file and writes its lines in reverse order to stdout.","name":"makefun-reverse-lines","private":true,"type":"module"}
